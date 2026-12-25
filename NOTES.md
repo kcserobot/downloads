@@ -1,0 +1,1 @@
+Please install this version before results day. It keeps receiving results even if the results website changes or has problems. Install it over the old one: you stay signed in. KCSE SMS 2026 is unchanged (1.1.0).
