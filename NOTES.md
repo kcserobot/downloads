@@ -1,1 +1,1 @@
-Please install this version before results day: older versions can no longer receive KCSE results. Results are saved on your device first, so nothing is lost if the internet drops, and the app notices at once when receiving opens. Install it over the old one: you stay signed in. KCSE SMS 2026 is unchanged (1.1.0).
+Please install this version before results day. Signing in is faster, and when very many schools sign in at the same moment the app waits and tries again by itself. Install it over the old one: you stay signed in. KCSE SMS 2026 is also updated (1.2.0).
