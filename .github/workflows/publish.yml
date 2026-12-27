@@ -21,6 +21,11 @@ jobs:
             curl -fsSL --retry 3 -o "$f" "$SOURCE/$f"
           done
           sha256sum -c ../SHA256SUMS
+          # The same files again with the version in the name; NAMES says which.
+          while read -r plain named; do
+            [ -n "$named" ] && cp "$plain" "$named"
+          done < ../NAMES
+          ls -l
       - name: Publish
         env:
           GH_TOKEN: ${{ github.token }}

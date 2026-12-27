@@ -1,1 +1,1 @@
-Please install this version before results day. Signing in is faster, and when very many schools sign in at the same moment the app waits and tries again by itself. Install it over the old one: you stay signed in. KCSE SMS 2026 is also updated (1.2.0).
+Please install this version before results day. The number of finished students now moves on the screen as results come in, on every device that is receiving. Install it over the old one: you stay signed in. KCSE SMS 2026 is unchanged (1.2.0).
